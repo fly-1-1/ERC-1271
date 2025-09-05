@@ -9,9 +9,15 @@
   },
   "scripts": {
     "compile": "hardhat compile",
+    "clean": "hardhat clean",
     "test": "hardhat test",
     "node": "hardhat node | cat",
+    "node:local": "hardhat node --hostname 127.0.0.1 --port 8545 | cat",
     "deploy": "hardhat run scripts/deploy.js --network hardhat",
-    "verify:local": "hardhat run scripts/verify.js --network localhost"
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "verify": "hardhat run scripts/verify.js --network hardhat",
+    "verify:local": "hardhat run scripts/verify.js --network localhost",
+    "console": "hardhat console --network hardhat",
+    "console:local": "hardhat console --network localhost"
   }
 }
